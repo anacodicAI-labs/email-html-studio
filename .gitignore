@@ -1,0 +1,18 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node (only if you add tooling later)
+node_modules/
+
+# Secrets — never commit
+.env
+*.env
+.env.*
+
+# Local working email drafts (keep your live campaign HTML out of the public repo)
+email.html
+*.local.html

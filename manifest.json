@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail HTML Studio",
+  "version": "1.0.1",
+  "description": "Side-panel HTML editor for Gmail. Paste email HTML and inject the rendered markup straight into the active compose window.",
+  "author": "Varanjot Singh",
+  "homepage_url": "https://github.com/anacodicAI-labs/gmail-html-studio",
+  "permissions": [],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*",
+    "https://mail.yahoo.com/*",
+    "https://*.titan.email/*",
+    "https://mail.zoho.com/*",
+    "https://mail.proton.me/*",
+    "https://mail.aol.com/*",
+    "https://mail.yandex.com/*",
+    "https://www.gmx.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*",
+        "https://mail.yahoo.com/*",
+        "https://*.titan.email/*",
+        "https://mail.zoho.com/*",
+        "https://mail.proton.me/*",
+        "https://mail.aol.com/*",
+        "https://mail.yandex.com/*",
+        "https://www.gmx.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ]
+}

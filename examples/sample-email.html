@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Email — Gmail HTML Studio</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f0f0f0;">
+  <!--
+    Generic demo email for Gmail HTML Studio.
+    Paste the whole thing into the extension panel and click "Inject into compose".
+    Notes:
+      - Inline CSS is used throughout (best for Gmail).
+      - Layout is table-based and ~600px wide.
+      - The image is a public https:// URL (Gmail cannot show local files).
+    Replace the text, links, and image with your own.
+  -->
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f0f0f0;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+
+        <table width="600" cellpadding="0" cellspacing="0" border="0" style="background-color:#ffffff; border:1px solid #e2e2e2;">
+
+          <!-- Header -->
+          <tr>
+            <td align="center" style="background-color:#0f172a; padding:32px 40px;">
+              <img src="https://anacodicai.s3.us-east-1.amazonaws.com/content/images/brand/logo.png"
+                   alt="Your logo" width="160"
+                   style="width:160px; max-width:160px; height:auto; display:block; margin:0 auto 14px auto;" />
+              <p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:22px; font-weight:bold; color:#ffffff;">
+                A clean email, in seconds
+              </p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:32px 40px; font-family:Arial,Helvetica,sans-serif; color:#333333;">
+              <p style="margin:0 0 14px 0; font-size:15px; line-height:1.7;">
+                Hi there,
+              </p>
+              <p style="margin:0 0 14px 0; font-size:15px; line-height:1.7;">
+                This is a sample email rendered by <strong>Gmail HTML Studio</strong>. Edit the HTML,
+                paste it into the panel, and inject it into a Gmail compose window — the styled
+                version shows up ready to send.
+              </p>
+              <p style="margin:0 0 24px 0; font-size:15px; line-height:1.7;">
+                Use inline CSS, table-based layout, and public <code>https://</code> images for the
+                most reliable results across email clients.
+              </p>
+
+              <!-- Button -->
+              <table cellpadding="0" cellspacing="0" border="0" style="margin:0 0 8px 0;">
+                <tr>
+                  <td align="center" style="background-color:#2563eb; border-radius:6px; padding:13px 32px;">
+                    <a href="https://example.com"
+                       style="font-family:Arial,Helvetica,sans-serif; font-size:15px; font-weight:bold; color:#ffffff; text-decoration:none;">
+                      Call to action &#8594;
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" style="background-color:#0f172a; padding:22px 40px;">
+              <p style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:12px; color:#94a3b8;">
+                Your Organization &#183;
+                <a href="https://example.com" style="color:#cbd5e1; text-decoration:none;">Website</a> &#183;
+                <a href="mailto:hello@example.com" style="color:#cbd5e1; text-decoration:none;">hello@example.com</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
